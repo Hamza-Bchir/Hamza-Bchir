@@ -12,7 +12,7 @@ MSc student at Université de Montréal working on machine unlearning in generat
   <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash" title="Bash" height="40"/></a>
   <a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" height="40"/></a>
   <a href="https://docs.nvidia.com/cuda/cuda-programming-guide/index.html" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/nvidia/76B900" alt="CUDA" title="CUDA" height="40"/></a>
-  <a href="https://huggingface.co/" target="_blank" rel="noreferrer"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Hugging Face" title="Hugging Face" height="40"/></a>
+  <a href="https://huggingface.co/docs" target="_blank" rel="noreferrer"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Hugging Face" title="Hugging Face" height="40"/></a>
   <a href="https://wandb.ai/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/wandb/assets/main/wandb-dots-logo.svg" alt="Weights &amp; Biases" title="Weights &amp; Biases" height="40"/></a>
   <a href="https://hydra.cc/" target="_blank" rel="noreferrer"><img src="https://hydra.cc/img/logo.svg" alt="Hydra" title="Hydra" height="40"/></a>
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" height="40"/></a>
