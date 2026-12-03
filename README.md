@@ -17,6 +17,4 @@ MSc student at Université de Montréal working on machine unlearning in generat
   <a href="https://hydra.cc/" target="_blank" rel="noreferrer"><img src="https://hydra.cc/img/logo.svg" alt="Hydra" title="Hydra" height="40"/></a>
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" height="40"/></a>
   <a href="https://docs.alliancecan.ca/wiki/Technical_documentation" target="_blank" rel="noreferrer"><img src="https://docs.alliancecan.ca/mediawiki/resources/assets/Alliance_logo_scaled.png" alt="Compute Canada" title="Compute Canada (Digital Research Alliance of Canada)" height="40"/></a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" title="Linux" height="40"/></a>
-  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" height="40"/></a>
 </p>
