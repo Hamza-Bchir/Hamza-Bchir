@@ -3,7 +3,8 @@ MSc student at Université de Montréal working on machine unlearning in generat
 
 **Interests:** generative models · machine unlearning · interpretability
 
-✉️ [hamza.bchir@umontreal.ca](mailto:hamza.bchir@umontreal.ca)
+<a href="https://hamza-bchir.github.io" target="_blank" rel="noreferrer"><img src="https://img.shields.io/website?url=https%3A%2F%2Fhamza-bchir.github.io&label=hamza-bchir.github.io&style=for-the-badge" alt="Website"/></a>
+<a href="https://x.com/BchirHamza30754" target="_blank" rel="noreferrer"><img src="https://img.shields.io/twitter/follow/BchirHamza30754?label=Follow%20%40BchirHamza30754&style=for-the-badge&color=1DA1F2" alt="Follow on X"/></a>
 
 ### Languages and Tools
 <p align="left">
@@ -18,3 +19,6 @@ MSc student at Université de Montréal working on machine unlearning in generat
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" height="40"/></a>
   <a href="https://docs.alliancecan.ca/wiki/Technical_documentation" target="_blank" rel="noreferrer"><img src="https://docs.alliancecan.ca/mediawiki/resources/assets/Alliance_logo_scaled.png" alt="Compute Canada" title="Compute Canada (Digital Research Alliance of Canada)" height="40"/></a>
 </p>
+
+### Contact
+Email: `hamza [dot] bchir [at] umontreal [dot] ca`
