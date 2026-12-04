@@ -1,7 +1,7 @@
 ### Hi, I'm Hamza 👋
-MSc student at Université de Montréal working on machine unlearning in generative models.
+MSc student at Université de Montréal working on machine unlearning in generative models, with a broader interest in AI safety.
 
-**Interests:** generative models · machine unlearning · interpretability
+**Interests:** machine unlearning · generative models · interpretability · representation learning
 
 <a href="https://hamza-bchir.github.io" target="_blank" rel="noreferrer"><img src="https://img.shields.io/website?url=https%3A%2F%2Fhamza-bchir.github.io&label=hamza-bchir.github.io&style=for-the-badge" alt="Website"/></a>
 <a href="https://x.com/BchirHamza30754" target="_blank" rel="noreferrer"><img src="https://img.shields.io/twitter/follow/BchirHamza30754?label=Follow%20%40BchirHamza30754&style=for-the-badge&color=1DA1F2" alt="Follow on X"/></a>
